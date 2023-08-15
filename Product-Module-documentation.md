@@ -22,7 +22,7 @@ Every product has primary fields such as **ID, Code, Name, Image, Category, Pric
 
 ## Class Diagram
 
-![image](https://github.com/K-A-M-PROJECT/backend/assets/61011535/b73f47fc-1ad9-4d99-9b93-ddd1ab5d5534)
+![image](https://github.com/K-A-M-PROJECT/backend/assets/61011535/79d4a59c-fdbd-4eaa-9fe7-74d64c83129c)
 
 ***
 

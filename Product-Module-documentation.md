@@ -23,6 +23,8 @@ Every product has primary fields such as **ID, Code, Name, Image, Category, Pric
 ## Data Model
 
 ![image](https://github.com/K-A-M-PROJECT/backend/assets/61011535/2bc1c869-6df8-4d64-bde2-f23357551376)
+![image](https://github.com/K-A-M-PROJECT/backend/assets/61011535/91a928e0-e3a8-4cc5-b269-ff7d54846aa1)
+
 
 ***
 

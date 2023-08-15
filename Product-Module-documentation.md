@@ -18,6 +18,8 @@ Every product has primary fields such as **ID, Code, Name, Image, Category, Pric
 
 ![image](https://github.com/K-A-M-PROJECT/backend/assets/61011535/fd3e098c-ecb4-49d7-b5a0-d27df2c5977a)
 
+***
+
 
 
 

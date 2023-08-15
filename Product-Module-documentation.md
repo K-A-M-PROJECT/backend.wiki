@@ -1,6 +1,6 @@
 # Welcome to Our Core Module: Product Management
 
-## > Intro
+## Intro
 
 Our project's backbone lies within this foundational module – the Product Management Module. With this module, you can introduce a variety of products, each with its unique set of attributes, both predefined or customizable.
 
@@ -16,7 +16,7 @@ Every product has primary fields such as **ID, Code, Name, Image, Category, Pric
 
 ***
 
-## > Technologies and Frameworks.
+## Technologies and Frameworks.
 
 1. Java.
 2. Spring Boot.
@@ -28,7 +28,7 @@ Every product has primary fields such as **ID, Code, Name, Image, Category, Pric
  
 ***
 
-## > Use Case Diagram
+## Use Case Diagram
 
 ![image](https://github.com/K-A-M-PROJECT/backend/assets/61011535/8d213175-594e-4043-a7d3-9ccdad83fa0e)
 

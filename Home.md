@@ -1,4 +1,4 @@
-Welcome to our open-source project for Online E-commerce System.
+# Welcome to our open-source project for Online E-commerce System.
 
 
 ## Technologies and Frameworks.
@@ -10,4 +10,3 @@ Welcome to our open-source project for Online E-commerce System.
 5. JUnit.
 6. Maven.
 7. Docker.
-***

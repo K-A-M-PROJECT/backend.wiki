@@ -16,8 +16,8 @@ Every product has primary fields such as **ID, Code, Name, Image, Category, Pric
 
 ## Use Case Diagram
 
-![image](https://github.com/K-A-M-PROJECT/backend/assets/61011535/72dcff32-30ad-4cae-829d-07757c4a1576)
+![image](https://github.com/K-A-M-PROJECT/backend/assets/61011535/fd3e098c-ecb4-49d7-b5a0-d27df2c5977a)
 
-***
+
 
 

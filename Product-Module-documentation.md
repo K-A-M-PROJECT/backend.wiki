@@ -4,7 +4,7 @@
 
 Our project's backbone lies within this foundational module – the Product Management Module. With this module, you can introduce a variety of products, each with its unique set of attributes, both predefined or customizable.
 
-Every product has primary fields such as **ID, Code, Name, Image, Category, Price, Discount, Unit, Rating, and Description.** Moreover, the flexibility of this module empowers you to add additional custom fields at any time, ensuring your site can deal with any type of product.
+Every product has primary fields such as **ID, Code, Name, Image, Category, Price, Discount, Unit, and Description.** Moreover, the flexibility of this module empowers you to add additional custom fields at any time, ensuring your site can deal with any type of product.
 
 **You can also find a product in 2 ways:**
 
@@ -22,7 +22,9 @@ Every product has primary fields such as **ID, Code, Name, Image, Category, Pric
 
 ## Class Diagram
 
-![image](https://github.com/K-A-M-PROJECT/backend/assets/61011535/bd1b8191-8985-422e-ad54-275dec19137a)
+![image](https://github.com/K-A-M-PROJECT/backend/assets/61011535/4584b234-c90e-4441-9a6f-f1a0cdd01805)
+
+
 
 
 
